@@ -1,1 +1,1 @@
-The wiki is cooming soon! For now refer to [useitagain.io](https://useitagain.io)
+# The wiki is cooming soon! For now refer to [useitagain.io](https://useitagain.io)
